@@ -1,0 +1,8 @@
+bert-score==0.3.13
+jieba==0.42.1
+nltk==3.9.1
+openai==1.77.0
+sentencepiece==0.2.0
+tokenizers==0.13.3
+torch==2.4.0
+transformers==4.30.2
